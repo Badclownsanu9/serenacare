@@ -1,0 +1,14 @@
+// Centre facilities — verified only. Icons are lucide names.
+export const facilities = [
+    { icon: "Stethoscope", en: { title: "Nursing and Treatment Facilities", desc: "Dedicated spaces for nursing care and treatments, under professional supervision." }, si: { title: "හෙද සහ ප්‍රතිකාර පහසුකම්", desc: "වෘත්තීය අධීක්ෂණය යටතේ හෙද සත්කාරය සහ ප්‍රතිකාර සඳහා වෙන් කළ අවකාශ." } },
+    { icon: "ClipboardList", en: { title: "Nursing Station", desc: "A central nursing station to monitor and coordinate resident care at all times." }, si: { title: "හෙද ස්ථානය", desc: "සෑම විටම නේවාසික රැකවරණය නිරීක්ෂණය කිරීමට සහ සම්බන්ධීකරණයට මධ්‍යම හෙද ස්ථානයක්." } },
+    { icon: "UtensilsCrossed", en: { title: "Dining Area", desc: "A comfortable dining space where meals are enjoyed together." }, si: { title: "ආහාර ගැනීමේ ප්‍රදේශය", desc: "ආහාර එකට රසවිඳින සුවපහසු ආහාර ගැනීමේ අවකාශයක්." } },
+    { icon: "Flower2", en: { title: "Garden", desc: "A calm garden for fresh air, relaxation and gentle outdoor time." }, si: { title: "උයන", desc: "නැවුම් වාතය, විවේකය සහ මෘදු එළිමහන් කාලය සඳහා සන්සුන් උයනක්." } },
+    { icon: "Sparkles", en: { title: "Recreation Area", desc: "Shared spaces for games, activities and social time." }, si: { title: "විනෝදාංශ ප්‍රදේශය", desc: "ක්‍රීඩා, ක්‍රියාකාරකම් සහ සමාජ වේලාව සඳහා පොදු අවකාශ." } },
+    { icon: "Sunrise", en: { title: "Religious & Spiritual Activities", desc: "Regular spiritual programmes, respecting every individual's beliefs." }, si: { title: "ආගමික සහ ආධ්‍යාත්මික ක්‍රියාකාරකම්", desc: "සෑම පුද්ගලයෙකුගේම විශ්වාසයට ගෞරව කරමින් නිතිපතා ආධ්‍යාත්මික වැඩසටහන්." } },
+    { icon: "Users", en: { title: "Family Visiting Facilities", desc: "Welcoming spaces for family visits and time together." }, si: { title: "පවුලේ නිල වීම් පහසුකම්", desc: "පවුලේ නිල වීම් සහ එකට කාලය සඳහා සාදරයෙන් පිළිගන්නා අවකාශ." } },
+    { icon: "BedDouble", en: { title: "Family Accommodation Facilities", desc: "Arrangements for family members who need to stay close to a resident." }, si: { title: "පවුලේ නවාතැන් පහසුකම්", desc: "නේවාසිකයෙකු අසල රැඳී සිටීම අවශ්‍ය පවුලේ සාමාජිකයින් සඳහා සැලැස්ම." } },
+    { icon: "Wifi", en: { title: "Wi-Fi", desc: "Free Wi-Fi to keep residents and families connected." }, si: { title: "Wi-Fi", desc: "නේවාසිකයන් සහ පවුල් සම්බන්ධව තබා ගැනීමට නොමිලේ Wi-Fi." } },
+    { icon: "Phone", en: { title: "Telephone Facilities", desc: "Free telephone facilities for regular communication with family." }, si: { title: "දුරකථන පහසුකම්", desc: "පවුලේ සාමාජිකයින් සමඟ නිතිපතා සන්නිවේදනය සඳහා නොමිලේ දුරකථන පහසුකම්." } },
+    { icon: "ShieldCheck", en: { title: "Patient Safety Facilities", desc: "Safety measures and professional supervision throughout the centre." }, si: { title: "රෝගී ආරක්ෂක පහසුකම්", desc: "මධ්‍යස්ථානය පුරා ආරක්ෂක ක්‍රමවේද සහ වෘත්තීය අධීක්ෂණය." } },
+];

@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --brand-green: #2e7d32;
+    --brand-dark: #174c35;
+    --brand-soft: #eaf4ec;
+    --brand-offwhite: #f8faf7;
+    --brand-grey: #667085;
+    --brand-ink: #202923;
+    --brand-line: #e5eae5;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    background-color: var(--brand-offwhite);
+    color: var(--brand-ink);
+    font-family: "Poppins", "Noto Sans Sinhala", system-ui, sans-serif;
+}
+
+::selection {
+    background: var(--brand-green);
+    color: #fff;
+}
+
+/* ---- Sinhala typography: swap to Noto Sans Sinhala with adjusted rhythm ---- */
+html.lang-si body {
+    font-family: "Noto Sans Sinhala", "Poppins", sans-serif;
+    line-height: 1.8;
+}
+html.lang-si .font-display,
+html.lang-si h1,
+html.lang-si h2,
+html.lang-si h3,
+html.lang-si h4 {
+    font-family: "Noto Sans Sinhala", sans-serif;
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: 0;
+}
+html.lang-si [data-testid="hero-headline"] {
+    font-size: clamp(2rem, 4.4vw, 3.5rem);
+}
+html.lang-si nav a {
+    font-size: 12px;
+}
+html.lang-si .tracking-tight,
+html.lang-si .tracking-tighter {
+    letter-spacing: 0;
+}
+
+/* ---- Editorial marquee ---- */
+@keyframes sc-marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+.sc-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: sc-marquee 55s linear infinite;
+    will-change: transform;
+}
+.sc-marquee:hover .sc-marquee-track {
+    animation-play-state: paused;
+}
+
+/* ---- Hero grain / vignette ---- */
+.sc-grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.28'/%3E%3C/svg%3E");
+}
+
+/* ---- Focus ---- */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--brand-green);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* ---- Thin elegant scrollbar ---- */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--brand-offwhite);
+}
+::-webkit-scrollbar-thumb {
+    background: #c6d5c8;
+    border-radius: 8px;
+    border: 2px solid var(--brand-offwhite);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-green);
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+    .sc-marquee-track {
+        animation: none;
+    }
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
